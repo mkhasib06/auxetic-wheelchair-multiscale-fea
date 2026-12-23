@@ -1,0 +1,5 @@
+Design,Formulation,Nodes,Elements,Converged_Strain_pct,Initial_k0_N_mm,Sag_at_200N_mm,fn_at_200N_Hz,Disp_at_500N_mm,Crossed_500N,Safe_Energy_at_500N_J,Safe_SEA_at_500N_J_kg,Cushioning_Ideality_at_500N,Cushioning_Ideality_at_Fpeak,SEA_at_35pct_J_kg,Force_at_40pct_N,Max_Force_N,nu21_at_10pct,nu21_at_20pct,Max_Local_Strain,E_stab_over_E_strain_pct
+01_Solid_Control,PLANE183_Baseline,34771,10726,21.17,1230.23,0.164,38.66,0.41,True,0.1021,1.58,0.4985,0.4985,nan,nan,12555.01,0.9604,1.0434,0.4232,0.0025
+02_Conventional_Hex,"PLANE182_EnhStrain_uP (K1=2,K6=1)",28771,26294,36.31,248.37,0.818,16.85,2.235,True,0.5861,9.09,0.5244,0.5244,203.33,nan,1759.1,0.7522,0.6363,0.6329,0.0126
+03_Uniform_Auxetic,"PLANE182_EnhStrain_uP (K1=2,K6=1)",30611,27141,45.0,75.48,2.669,9.39,15.332,True,3.1929,49.51,0.4165,0.4165,35.39,375.47,610.79,-0.3724,-0.2451,0.4096,0.0559
+04_Graded_Auxetic,"PLANE182_Bbar_uP (K1=0,K6=1)",31023,27537,15.24,72.29,3.528,2.39,5.487,False,0.7911,12.27,0.2884,0.7203,nan,nan,200.19,-0.2514,nan,0.3279,2.8642

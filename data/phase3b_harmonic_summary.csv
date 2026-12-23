@@ -1,0 +1,8 @@
+Config,k_tan_N_mm,c_damp_Ns_mm,f_bounce_Hz,f_frame_Hz,T_max,Isolation_Onset_Hz,Mean_T_SpineBand_4_8Hz,Mean_T_CourtBand_12_40Hz
+00_Rigid_Mount,100000.0,1.7889,69.23,130.58,1.218,>50.0,1.0027,1.0571
+01_Solid_Control,1216.108,1.3809,37.59,130.58,4.238,>50.0,1.0276,2.2774
+02_Conventional_Hex,229.544,0.5999,16.91,130.58,3.829,23.96,1.1541,1.3172
+03_Uniform_Auxetic,58.104,0.3018,8.56,130.58,3.753,12.12,2.1113,0.2488
+04b_Gentle_Graded,68.368,0.3274,9.28,130.58,3.754,13.15,1.8336,0.3051
+03_Uniform_Auxetic_QZS_Plateau,0.05,0.0089,0.25,130.58,0.101,1.0,0.0125,0.0031
+04b_Gentle_Graded_QZS_Plateau,15.233,0.1545,4.39,130.58,3.576,6.24,1.6272,0.072

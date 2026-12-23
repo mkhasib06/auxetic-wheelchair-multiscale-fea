@@ -1,0 +1,43 @@
+# Large CAD / FEA / CFD solver binaries and archives
+*.rst
+*.rth
+*.db
+*.dbb
+*.esav
+*.full
+*.mode
+*.sub
+*.wbpj
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+*.msh
+*.msh.h5
+*.cdat
+*.scdocx
+*.dsco
+*.step
+*.stp
+*.x_t
+*.sldprt
+*.sldasm
+*.slddrw
+*.pdf
+*_files/
+
+# Solver logs and scratch outputs
+*.err
+*.out
+*.log
+*.trn
+*.lock
+cleanup-fluent-*.bat
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

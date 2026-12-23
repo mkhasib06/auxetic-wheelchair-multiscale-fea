@@ -1,0 +1,5 @@
+Design,COMBIN39_Col,Method,F_plat_N,delta_a_mm,delta_b_mm,True_FEA_U_500N_J,COMBIN39_U_500N_J,Energy_Error_pct,Status
+01_Solid_Control,F_Solid_N,Direct Monotonic FEA,,,,0.1021,0.1018,-0.352,PASS
+02_Conventional_Hex,F_Hex_N,Direct Monotonic FEA,,,,0.5861,0.5858,-0.056,PASS
+03_Uniform_Auxetic,F_UniformAux_N,Energy-Matched Plateau (brentq),202.18,2.7,12.56,3.1929,3.1929,0.0,PASS
+04b_Gentle_Graded,F_GentleGraded_N,Energy-Matched Plateau (brentq),244.46,3.52,6.07,2.4903,2.4903,0.0,PASS

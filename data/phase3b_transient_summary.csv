@@ -1,0 +1,6 @@
+Config,Static_Sag_mm,Max_Isolator_Stroke_mm,Within_16p2mm_Verified,Peak_Seat_Accel_g,Accel_Reduction_vs_Rigid_pct,Peak_Transmitted_Force_Per_Mount_N,Force_Reduction_vs_Rigid_pct,Peak_Frame_VonMises_MPa,Stress_Reduction_vs_Rigid_pct,Min_Dynamic_FOS
+00_Rigid_Mount,0.002,0.0106,True,4.4449,0.0,1098.31,0.0,44.223,0.0,6.24
+01_Solid_Control,0.1614,0.7686,True,3.7931,14.66,951.85,13.34,39.194,11.37,7.04
+02_Conventional_Hex,0.8029,2.6188,True,1.9082,57.07,571.71,47.95,23.817,46.14,11.59
+03_Uniform_Auxetic,2.6471,14.0888,True,0.7351,83.46,340.5,69.0,14.284,67.7,19.32
+04b_Gentle_Graded,2.6743,8.8245,True,0.7556,83.0,344.58,68.63,14.452,67.32,19.1

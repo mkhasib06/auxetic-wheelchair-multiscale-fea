@@ -1,0 +1,5 @@
+Design,2D_Area_mm2,Area_Dev_Pct,Method,Global_Size_mm,Nodes,Elements,Min_Element_Quality,Avg_Element_Quality,Max_Skewness,Max_Aspect_Ratio,Count_Bottom,Count_Top,Count_LeftMid,Count_RightMid,Count_SelfContact,QA_Status
+01_Solid_Control,888.3334,0.0,QuadDominant,0.28,34771,11252,0.9977,0.9998,0.0377,1.0699,1,1,1,1,0,PASS
+02_Conventional_Hex,888.6457,0.0352,QuadDominant,0.28,54713,16930,0.5031,0.9539,0.6783,2.8196,1,1,1,1,326,PASS
+03_Uniform_Auxetic,889.0827,0.0844,QuadDominant,0.24,70892,21591,0.5607,0.9625,0.7282,2.7904,1,1,1,1,398,PASS
+04_Graded_Auxetic,888.772,0.0494,QuadDominant,0.28,61953,18802,0.4281,0.9508,0.7001,2.8789,1,1,1,1,414,PASS

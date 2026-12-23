@@ -1,0 +1,4 @@
+Mesh_Level,Global_Size_mm,Junction_Size_mm,Nodes,Elements,Min_Element_Quality,Mech_Max_VonMises_MPa,Structural_Peak_VonMises_MPa,Peak_On_BC_Edge,Hotspot_Location,Hotspot_XYZ_mm,Max_Deformation_mm,Min_FOS,Sum_Reaction_Y_N
+Coarse,29.65,13.59,87967,44027,0.05452,21.02,21.02,False,Left (-X) Axle Beam Cantilever (between Lug & Hub Shoulder),"[-239.94, 299.1, -40.66]",0.1833,13.13,1962.0
+Medium,20.53,8.98,102993,51848,0.05977,18.605,18.605,False,Left (-X) Axle Beam Cantilever (between Lug & Hub Shoulder),"[-241.14, 303.86, -39.98]",0.1909,14.835,1962.0
+Fine,17.48,6.04,121711,61569,0.07068,19.753,19.753,False,Left (-X) Axle Beam Cantilever (between Lug & Hub Shoulder),"[-239.26, 296.25, -40.02]",0.195,13.973,1962.0

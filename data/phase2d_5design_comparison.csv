@@ -1,0 +1,6 @@
+Design,Conv_Strain_pct,k0_N_mm,Sag_200N_mm,fn_200N_Hz,First_Peak_N,delta_500N_mm,Crossed_500N,U_500N_J,Safe_SEA_500N_J_kg,nu21_10pct,Max_Local_Strain,Max_Estab_Pct,Formulation
+01_Solid_Control,21.17,1230.23,0.164,38.66,12555.01,0.41,True,0.1021,1.58,0.9604,0.4232,0.0025,PLANE183_Baseline
+02_Conventional_Hex,36.31,248.37,0.818,16.85,1759.1,2.235,True,0.5861,9.09,0.7522,0.6329,0.0126,"PLANE182_EnhStrain_uP (K1=2,K6=1)"
+03_Uniform_Auxetic,45.0,75.48,2.669,9.39,318.63,15.332,True,3.1929,49.51,-0.3724,0.4096,0.0559,"PLANE182_EnhStrain_uP (K1=2,K6=1)"
+04_Graded_Auxetic,15.24,72.29,3.528,2.39,200.19,5.487,False,0.7911,12.27,-0.2514,0.3279,2.8642,"PLANE182_Bbar_uP (K1=0,K6=1)"
+04b_Gentle_Graded,28.76,74.96,2.728,8.96,255.97,10.354,False,2.4903,38.62,-0.3336,0.407,0.0126,"PLANE182_Bbar_uP (K1=0,K6=1)"

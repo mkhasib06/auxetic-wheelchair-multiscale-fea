@@ -1,0 +1,4 @@
+Load_Case,Peak_VonMises_MPa,Structural_Peak_VonMises_MPa,Peak_On_BC_Edge,Hotspot_Location,Hotspot_XYZ_mm,Min_FOS,Structural_Min_FOS,Max_Deformation_mm,Frame_Mass_kg,Applied_F_N,Reaction_F_N,Equilibrium_Err_pct,FOS_Pass_GE_2p0
+Case_A_2p5g_Vertical_Drop,19.753,19.753,False,Left (-X) Axle Beam Cantilever (between Lug & Hub Shoulder),"[-239.26, 296.25, -40.02]",13.973,13.973,0.195,3.1328,"(0.0, -1962.0, 0.0)","(0.0, 1962.0, 0.0)",0.0,True
+Case_B_1p0g_Lateral_Cut,20.907,20.907,False,Right (+X) Axle Beam Cantilever (between Lug & Hub Shoulder),"[238.4, 300.62, -19.32]",13.201,13.201,0.3804,3.1328,"(785.0, -785.0, 0.0)","(-785.0, 785.0, 0.0)",0.0,True
+Case_C_Frontal_Collision,66.676,66.676,False,Front Court Bumper Cross-Bar / Elbow (Left (-X)),"[-142.27, 118.54, 293.72]",4.139,4.139,0.5207,3.1328,"(0.0, -785.0, -1500.0)","(0.0, 785.0, 1500.0)",0.003,True
